@@ -1,0 +1,24 @@
+{
+  "originHash" : "837dc3a758a8cba6f07aeb95fa8068b94f57088a8bfe70cdd7ede1f2f8d339fd",
+  "pins" : [
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser",
+      "state" : {
+        "revision" : "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+        "version" : "1.8.2"
+      }
+    },
+    {
+      "identity" : "tbrestclientlib",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/JoooHannesk/tbrestclientlib",
+      "state" : {
+        "revision" : "ffb44e53154b0f90e0f5b361337ccdb7f3d60135",
+        "version" : "0.0.21"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,6 +1,6 @@
 # tbdataexporter
 
-A small command-line tool that exports time-series (telemetry) data from a
+This is a small macOS command-line tool that exports time-series (telemetry) data from a
 [ThingsBoard](https://thingsboard.io) server as CSV files.
 
 ## What is this?
@@ -11,13 +11,11 @@ through the REST API, downloads the telemetry of a device for a date range and
 writes it to a CSV file.
 
 It uses my Swift library **[TBRESTClientLib](https://github.com/JoooHannesk/tbrestclientlib)**
-for all communication with the ThingsBoard REST API
-([documentation](https://tbrestclientlib.kinzig-developer-docs.com/documentation/tbrestclientlib)).
+for all communication with the ThingsBoard REST API.
 
 ## Building
 
-This is a macOS command-line tool written in Swift. Its dependencies
-([TBRESTClientLib](https://github.com/JoooHannesk/tbrestclientlib) and
+Its dependencies ([TBRESTClientLib](https://github.com/JoooHannesk/tbrestclientlib) and
 [swift-argument-parser](https://github.com/apple/swift-argument-parser)) are
 fetched by the Swift Package Manager. Open `tbdataexporter.xcodeproj` in Xcode and
 build it, or build from the terminal:
